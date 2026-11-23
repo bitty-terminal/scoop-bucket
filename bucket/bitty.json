@@ -1,19 +1,19 @@
 {
-    "version": "0.0.47",
+    "version": "0.0.48",
     "description": "Bitty pre-alpha terminal workspace minimal correct terminal",
     "homepage": "https://github.com/bitty-terminal/bitty",
     "license": "MIT OR Apache-2.0",
-    "notes": "Downloads use the R2-backed CDN (cdn.bitty.run). GitHub Releases fallback: https://github.com/bitty-terminal/bitty/releases/tag/v0.0.47",
+    "notes": "Downloads use the R2-backed CDN (cdn.bitty.run). GitHub Releases fallback: https://github.com/bitty-terminal/bitty/releases/tag/v0.0.48",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.bitty.run/releases/v0.0.47/bitty-0.0.47-windows-x86_64.zip",
-            "hash": "730ecc303293254cc16d44ee1b3313ec18be60e16cd12d1ef9a238dc799ac7ad",
+            "url": "https://cdn.bitty.run/releases/v0.0.48/bitty-0.0.48-windows-x86_64.zip",
+            "hash": "9b9fc9f5025f0f3bcd1148cd460566935b81e1cc0e9feb3a1a5d1b80c62681bd",
             "bin": [["bitty.com", "bitty"]],
             "shortcuts": [["bitty.exe", "Bitty"]]
         },
         "arm64": {
-            "url": "https://cdn.bitty.run/releases/v0.0.47/bitty-0.0.47-windows-aarch64.zip",
-            "hash": "e909a53330e3c394169bee3c3aa0db9ca3fec143d55d08dc2edcb6737cceed7c",
+            "url": "https://cdn.bitty.run/releases/v0.0.48/bitty-0.0.48-windows-aarch64.zip",
+            "hash": "c11f0a3d7a242709fdb83aba9a95ae2f565dc0216d20529df9de9decddb5006f",
             "bin": [["bitty.com", "bitty"]],
             "shortcuts": [["bitty.exe", "Bitty"]]
         }
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.bitty.run/releases/v$version/bitty-0.0.47-windows-x86_64.zip"
+                "url": "https://cdn.bitty.run/releases/v$version/bitty-0.0.48-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://cdn.bitty.run/releases/v$version/bitty-0.0.47-windows-aarch64.zip"
+                "url": "https://cdn.bitty.run/releases/v$version/bitty-0.0.48-windows-aarch64.zip"
             }
         }
     }
